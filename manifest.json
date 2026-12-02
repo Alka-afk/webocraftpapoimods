@@ -2326,9 +2326,12 @@
         "xaerolib"
       ],
       "modId": "xaerominimap",
+      "optional": true,
       "path": "mods/xaerominimap-fabric-26.3-26.6.2.jar",
+      "quality": true,
       "sha256": "418f8b1481cfa133d366c2224ecddec79cc466152754febcb1b386137e2d5f71",
       "size": 2233189,
+      "tier": "high",
       "url": "https://raw.githubusercontent.com/Alka-afk/webocraftpapoimods/fabric-26.3/mods/xaerominimap-fabric-26.3-26.6.2.jar"
     },
     {
@@ -2418,7 +2421,7 @@
       "url": "https://raw.githubusercontent.com/Alka-afk/webocraftpapoimods/fabric-26.3/shaderpacks/Ethereal%20Shaders.zip"
     }
   ],
-  "generatedAt": "2026-12-02T19:31:52.000Z",
+  "generatedAt": "2026-12-02T19:32:03.000Z",
   "minecraft": {
     "loader": {
       "type": "fabric",
