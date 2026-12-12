@@ -1,0 +1,6 @@
+# Ajustado por Webocraft para que Distant Horizons y los shaders se vean bien.
+# (cielo, niebla y niebla de agua propios de los biomas de Alex's Caves desactivados)
+[visuals]
+	biome_sky_overrides = false
+	biome_sky_fog_overrides = false
+	biome_water_fog_overrides = false
